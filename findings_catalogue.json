@@ -1,12 +1,12 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "tool": "bastion",
-  "generated": "from audit_rules YAML + TI findings",
+  "generated": "2026-12-11T05:43:10Z",
   "total": 60,
   "findings": [
     {
-      "id": "BA-001",
-      "title": "Firewall: No Default-Deny Rule at End of Policy",
+      "id": "FW-001",
+      "title": "No Default-Deny Rule at End of Policy",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -50,8 +50,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-002",
-      "title": "Firewall: Any-Any-Any Permit Rule Detected",
+      "id": "FW-002",
+      "title": "Any-Any-Any Permit Rule Detected",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -84,7 +84,7 @@
       "searchsploit_terms": [],
       "metasploit_modules": [],
       "kev": false,
-      "remediation_brief": "1. Immediately remove or disable the any-any permit rule. 2. Implement principle of least privilege — only permit required traffic flows. 3. Document all required flows before rebuilding the policy. 4. Use a test environment to validate replacement rules before deploying.",
+      "remediation_brief": "1. Immediately remove or disable the any-any permit rule. 2. Implement principle of least privilege \u2014 only permit required traffic flows. 3. Document all required flows before rebuilding the policy. 4. Use a test environment to validate replacement rules before deploying.",
       "remediation_component": "Network",
       "remediation_category": "Access Control",
       "remediation_effort": "immediate",
@@ -95,8 +95,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-003",
-      "title": "Firewall: Disabled Rules Present in Production Configuration",
+      "id": "FW-004",
+      "title": "Disabled Rules Present in Production Configuration",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -138,8 +138,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-004",
-      "title": "Firewall: Duplicate Firewall Rules Detected",
+      "id": "FW-005",
+      "title": "Duplicate Firewall Rules Detected",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -181,8 +181,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-005",
-      "title": "Firewall: Shadowed Rules — Unreachable Policy Entries",
+      "id": "FW-006",
+      "title": "Shadowed Rules \u2014 Unreachable Policy Entries",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -224,8 +224,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-006",
-      "title": "Firewall: Suboptimal Rule Ordering",
+      "id": "FW-007",
+      "title": "Suboptimal Rule Ordering",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -265,8 +265,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-007",
-      "title": "RDP: RDP Permitted from Any Source",
+      "id": "FW-010",
+      "title": "RDP Permitted from Any Source",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -310,8 +310,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-008",
-      "title": "Firewall: SSH Permitted from External/Untrusted Sources",
+      "id": "FW-011",
+      "title": "SSH Permitted from External/Untrusted Sources",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -355,8 +355,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-009",
-      "title": "Insecure Protocol Detected: Telnet Permitted Through Firewall",
+      "id": "FW-012",
+      "title": "Telnet Permitted Through Firewall",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -400,8 +400,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-010",
-      "title": "FTP: FTP Permitted Through Firewall",
+      "id": "FW-013",
+      "title": "FTP Permitted Through Firewall",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -445,8 +445,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-011",
-      "title": "Firewall: SMB Permitted from External Sources (TCP 445)",
+      "id": "FW-014",
+      "title": "SMB Permitted from External Sources (TCP 445)",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -490,8 +490,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-012",
-      "title": "RPC: MS-RPC Permitted from External Sources (TCP 135)",
+      "id": "FW-015",
+      "title": "MS-RPC Permitted from External Sources (TCP 135)",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -533,8 +533,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-013",
-      "title": "Firewall: NetBIOS Permitted Through Firewall",
+      "id": "FW-016",
+      "title": "NetBIOS Permitted Through Firewall",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -576,8 +576,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-014",
-      "title": "SNMP: SNMP Permitted from Any Source",
+      "id": "FW-017",
+      "title": "SNMP Permitted from Any Source",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -621,8 +621,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-015",
-      "title": "Authentication: SNMP v1/v2c Weak Authentication Exposure",
+      "id": "FW-018",
+      "title": "SNMP v1/v2c Weak Authentication Exposure",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -664,8 +664,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-016",
-      "title": "Firewall: WinRM Permitted from External Sources (TCP 5985/5986)",
+      "id": "FW-019",
+      "title": "WinRM Permitted from External Sources (TCP 5985/5986)",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -707,8 +707,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-017",
-      "title": "Database: Database Ports Exposed to External Sources",
+      "id": "FW-020",
+      "title": "Database Ports Exposed to External Sources",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -752,8 +752,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-018",
-      "title": "Database: Elasticsearch Exposed to External Sources (TCP 9200/9300)",
+      "id": "FW-021",
+      "title": "Elasticsearch Exposed to External Sources (TCP 9200/9300)",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -795,8 +795,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-019",
-      "title": "Database: Redis/Memcached Exposed to External Sources",
+      "id": "FW-022",
+      "title": "Redis/Memcached Exposed to External Sources",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -827,7 +827,7 @@
       "searchsploit_terms": [],
       "metasploit_modules": [],
       "kev": false,
-      "remediation_brief": "1. Immediately block TCP 6379 and 11211 from untrusted sources. 2. Enable Redis AUTH and bind to localhost or internal addresses only. 3. Disable Memcached UDP to prevent amplification abuse. 4. Place caching services behind application tier — never expose externally.",
+      "remediation_brief": "1. Immediately block TCP 6379 and 11211 from untrusted sources. 2. Enable Redis AUTH and bind to localhost or internal addresses only. 3. Disable Memcached UDP to prevent amplification abuse. 4. Place caching services behind application tier \u2014 never expose externally.",
       "remediation_component": "Network",
       "remediation_category": "Access Control",
       "remediation_effort": "immediate",
@@ -838,14 +838,14 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-020",
-      "title": "Firewall: TFTP Permitted Through Firewall",
+      "id": "FW-023",
+      "title": "TFTP Permitted Through Firewall",
       "aliases": [],
       "source_tools": [
         "bastion"
       ],
       "risk": "HIGH",
-      "description": "A firewall rule permits TFTP (UDP 69). TFTP has no authentication mechanism — any client that can reach the TFTP server can read and write files.",
+      "description": "A firewall rule permits TFTP (UDP 69). TFTP has no authentication mechanism \u2014 any client that can reach the TFTP server can read and write files.",
       "impact": "TFTP enables unauthenticated file reads and writes. Attackers who can reach TFTP servers can read configuration files, firmware, and write malicious files.",
       "cwe": [],
       "cve_examples": [],
@@ -881,8 +881,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-021",
-      "title": "NTP: NTP Access Not Restricted to Trusted Sources",
+      "id": "FW-024",
+      "title": "NTP Access Not Restricted to Trusted Sources",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -924,8 +924,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-022",
-      "title": "Firewall: DNS Outbound Not Restricted to Authorised Resolvers",
+      "id": "FW-025",
+      "title": "DNS Outbound Not Restricted to Authorised Resolvers",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -967,8 +967,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-023",
-      "title": "Firewall: ICMP Not Restricted",
+      "id": "FW-026",
+      "title": "ICMP Not Restricted",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1010,8 +1010,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-024",
-      "title": "Wireless Management: Management Access Not Restricted to Management Zone",
+      "id": "FW-030",
+      "title": "Management Access Not Restricted to Management Zone",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1055,8 +1055,8 @@
       "_x_check_type": "management_access"
     },
     {
-      "id": "BA-025",
-      "title": "Wireless Management: HTTP Used for Device Management",
+      "id": "FW-031",
+      "title": "HTTP Used for Device Management",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1100,8 +1100,8 @@
       "_x_check_type": "management_access"
     },
     {
-      "id": "BA-026",
-      "title": "Insecure Protocol Detected: Telnet Used for Device Management",
+      "id": "FW-032",
+      "title": "Telnet Used for Device Management",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1143,8 +1143,8 @@
       "_x_check_type": "management_access"
     },
     {
-      "id": "BA-027",
-      "title": "Wireless Management: No Source Restriction on SSH/HTTPS Management Access",
+      "id": "FW-033",
+      "title": "No Source Restriction on SSH/HTTPS Management Access",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1186,8 +1186,8 @@
       "_x_check_type": "management_access"
     },
     {
-      "id": "BA-028",
-      "title": "Wireless Management: HTTPS Management Accessible from Any Source",
+      "id": "FW-034",
+      "title": "HTTPS Management Accessible from Any Source",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1229,8 +1229,8 @@
       "_x_check_type": "management_access"
     },
     {
-      "id": "BA-029",
-      "title": "Firewall: Permit Rules Without Logging Enabled",
+      "id": "FW-040",
+      "title": "Permit Rules Without Logging Enabled",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1275,8 +1275,8 @@
       "_x_check_type": "logging"
     },
     {
-      "id": "BA-030",
-      "title": "Firewall: Deny Rules Without Logging Enabled",
+      "id": "FW-041",
+      "title": "Deny Rules Without Logging Enabled",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1320,8 +1320,8 @@
       "_x_check_type": "logging"
     },
     {
-      "id": "BA-031",
-      "title": "Firewall: No Logging Configured — Complete Forensic Blind Spot",
+      "id": "FW-042",
+      "title": "No Logging Configured \u2014 Complete Forensic Blind Spot",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1366,8 +1366,8 @@
       "_x_check_type": "logging"
     },
     {
-      "id": "BA-032",
-      "title": "Firewall: No DMZ (Demilitarised Zone) Detected",
+      "id": "FW-050",
+      "title": "No DMZ (Demilitarised Zone) Detected",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1411,8 +1411,8 @@
       "_x_check_type": "segmentation"
     },
     {
-      "id": "BA-033",
-      "title": "Firewall: Direct Internet-to-Internal Permit Without DMZ Intermediate",
+      "id": "FW-051",
+      "title": "Direct Internet-to-Internal Permit Without DMZ Intermediate",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1454,8 +1454,8 @@
       "_x_check_type": "segmentation"
     },
     {
-      "id": "BA-034",
-      "title": "Firewall: Flat Network — Only One Zone or Interface Defined",
+      "id": "FW-052",
+      "title": "Flat Network \u2014 Only One Zone or Interface Defined",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1499,8 +1499,8 @@
       "_x_check_type": "segmentation"
     },
     {
-      "id": "BA-035",
-      "title": "Firewall: Server-to-Workstation Traffic Unrestricted",
+      "id": "FW-053",
+      "title": "Server-to-Workstation Traffic Unrestricted",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1542,8 +1542,8 @@
       "_x_check_type": "segmentation"
     },
     {
-      "id": "BA-036",
-      "title": "Firewall: Internal RFC-1918 Addresses Potentially Reachable Without NAT",
+      "id": "FW-060",
+      "title": "Internal RFC-1918 Addresses Potentially Reachable Without NAT",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1585,8 +1585,8 @@
       "_x_check_type": "nat"
     },
     {
-      "id": "BA-037",
-      "title": "Information Disclosure: 1:1 Static NAT Exposes Internal Host Directly to Internet",
+      "id": "FW-061",
+      "title": "1:1 Static NAT Exposes Internal Host Directly to Internet",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1626,8 +1626,8 @@
       "_x_check_type": "nat"
     },
     {
-      "id": "BA-038",
-      "title": "Firewall: IPv6 Traffic Not Addressed in Policy",
+      "id": "FW-070",
+      "title": "IPv6 Traffic Not Addressed in Policy",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1669,8 +1669,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-039",
-      "title": "Authentication Bypass: GRE/IPSec Tunnels Permitted Without Authentication Requirement",
+      "id": "FW-071",
+      "title": "GRE/IPSec Tunnels Permitted Without Authentication Requirement",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1712,8 +1712,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-040",
-      "title": "Firewall: BGP/OSPF Routing Protocols Permitted from External Sources",
+      "id": "FW-072",
+      "title": "BGP/OSPF Routing Protocols Permitted from External Sources",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1755,8 +1755,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-041",
-      "title": "Firewall: Outbound SMTP Not Restricted to Mail Relay",
+      "id": "FW-073",
+      "title": "Outbound SMTP Not Restricted to Mail Relay",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1798,8 +1798,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-042",
-      "title": "Authentication Bypass: TLS/SSL Bypass or Inspection Not Configured",
+      "id": "FW-074",
+      "title": "TLS/SSL Bypass or Inspection Not Configured",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1841,8 +1841,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-043",
-      "title": "Firewall: VoIP SIP Permitted Without Restriction",
+      "id": "FW-080",
+      "title": "VoIP SIP Permitted Without Restriction",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1884,8 +1884,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-044",
-      "title": "Firewall: Video Conferencing Ports Unrestricted",
+      "id": "FW-081",
+      "title": "Video Conferencing Ports Unrestricted",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1927,8 +1927,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-045",
-      "title": "IoT: MQTT IoT Protocol Exposed (TCP 1883/8883)",
+      "id": "FW-082",
+      "title": "MQTT IoT Protocol Exposed (TCP 1883/8883)",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -1970,8 +1970,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-046",
-      "title": "Network Misconfiguration: RDP Permitted on Non-Standard Ports",
+      "id": "FW-083",
+      "title": "RDP Permitted on Non-Standard Ports",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2013,270 +2013,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-047",
-      "title": "Firewall: Cato WAN Firewall: Any-Any Permit Rule",
-      "aliases": [],
-      "source_tools": [
-        "bastion"
-      ],
-      "risk": "CRITICAL",
-      "description": "A WAN firewall rule permits all traffic with no source, destination, or service restrictions across SD-WAN sites.",
-      "impact": "Unrestricted site-to-site traffic bypasses intended network segmentation, allowing lateral movement between all connected sites.",
-      "cwe": [],
-      "cve_examples": [],
-      "cvss_v3_base": 9.9,
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "nessus_plugin_ids": [],
-      "qualys_qids": [],
-      "owasp_web": "",
-      "owasp_api": "",
-      "nist_csf2": [],
-      "nist_800_53": [
-        "SC-7"
-      ],
-      "nist_800_171": [],
-      "pci_dss_4": [],
-      "iso_27001": [
-        "A.8.22"
-      ],
-      "iso_27002": [],
-      "soc2": [],
-      "hitrust": [],
-      "gdpr": [],
-      "mitre_attack": [],
-      "searchsploit_terms": [],
-      "metasploit_modules": [],
-      "kev": false,
-      "remediation_brief": "Replace any-any rules with specific site-to-site policies. Define explicit allowed traffic per application and direction.",
-      "remediation_component": "Network",
-      "remediation_category": "Access Control",
-      "remediation_effort": "immediate",
-      "validation_tools": [
-        "bastion"
-      ],
-      "_x_fw_rule_id": "FW-200",
-      "_x_check_type": "rule_criteria"
-    },
-    {
-      "id": "BA-048",
-      "title": "Firewall: Cato Internet Firewall: Outbound Any-Any Permit",
-      "aliases": [],
-      "source_tools": [
-        "bastion"
-      ],
-      "risk": "HIGH",
-      "description": "Internet-bound traffic is permitted without application or destination restriction, bypassing CASB and URL filtering controls.",
-      "impact": "Users can reach any internet destination on any port, enabling data exfiltration and access to malicious infrastructure.",
-      "cwe": [],
-      "cve_examples": [],
-      "cvss_v3_base": 8.2,
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:M/A:N",
-      "nessus_plugin_ids": [],
-      "qualys_qids": [],
-      "owasp_web": "",
-      "owasp_api": "",
-      "nist_csf2": [],
-      "nist_800_53": [
-        "SC-7"
-      ],
-      "nist_800_171": [],
-      "pci_dss_4": [],
-      "iso_27001": [],
-      "iso_27002": [],
-      "soc2": [],
-      "hitrust": [],
-      "gdpr": [],
-      "mitre_attack": [],
-      "searchsploit_terms": [],
-      "metasploit_modules": [],
-      "kev": false,
-      "remediation_brief": "Enable Cato CASB and URL Filtering. Define explicit application allow-lists for internet access. Block all non-approved traffic by default.",
-      "remediation_component": "Network",
-      "remediation_category": "Access Control",
-      "remediation_effort": "short_term",
-      "validation_tools": [
-        "bastion"
-      ],
-      "_x_fw_rule_id": "FW-201",
-      "_x_check_type": "rule_criteria"
-    },
-    {
-      "id": "BA-049",
-      "title": "Firewall: Cato: No Identity-Based Policy — All Rules Use IP/Network Only",
-      "aliases": [],
-      "source_tools": [
-        "bastion"
-      ],
-      "risk": "MEDIUM",
-      "description": "All firewall rules use IP addresses or network objects with no user or group identity conditions, missing the zero-trust identity layer.",
-      "impact": "Any device with a matching IP can traverse permitted paths regardless of user identity, reducing the effectiveness of the SASE model.",
-      "cwe": [],
-      "cve_examples": [],
-      "cvss_v3_base": 4.8,
-      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:M/I:M/A:N",
-      "nessus_plugin_ids": [],
-      "qualys_qids": [],
-      "owasp_web": "",
-      "owasp_api": "",
-      "nist_csf2": [],
-      "nist_800_53": [
-        "AC-17"
-      ],
-      "nist_800_171": [],
-      "pci_dss_4": [],
-      "iso_27001": [
-        "A.8.20"
-      ],
-      "iso_27002": [],
-      "soc2": [],
-      "hitrust": [],
-      "gdpr": [],
-      "mitre_attack": [],
-      "searchsploit_terms": [],
-      "metasploit_modules": [],
-      "kev": false,
-      "remediation_brief": "Migrate rules to identity-based policies using Cato's user/group identity conditions where possible.",
-      "remediation_component": "Network",
-      "remediation_category": "Access Control",
-      "remediation_effort": "long_term",
-      "validation_tools": [
-        "bastion"
-      ],
-      "_x_fw_rule_id": "FW-202",
-      "_x_check_type": "rulebase_structure"
-    },
-    {
-      "id": "BA-050",
-      "title": "Firewall: Cloudflare Gateway: No Default Block on Network Policy",
-      "aliases": [],
-      "source_tools": [
-        "bastion"
-      ],
-      "risk": "HIGH",
-      "description": "No default-deny network policy exists in Cloudflare Gateway. Traffic not matching any explicit rule is passed through.",
-      "impact": "Traffic not matching any explicit rule is permitted by default, allowing access to unclassified destinations and services.",
-      "cwe": [],
-      "cve_examples": [],
-      "cvss_v3_base": 7.3,
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:M/I:M/A:L",
-      "nessus_plugin_ids": [],
-      "qualys_qids": [],
-      "owasp_web": "",
-      "owasp_api": "",
-      "nist_csf2": [],
-      "nist_800_53": [
-        "SC-7(5)"
-      ],
-      "nist_800_171": [],
-      "pci_dss_4": [],
-      "iso_27001": [],
-      "iso_27002": [],
-      "soc2": [],
-      "hitrust": [],
-      "gdpr": [],
-      "mitre_attack": [],
-      "searchsploit_terms": [],
-      "metasploit_modules": [],
-      "kev": false,
-      "remediation_brief": "Add a catch-all network policy at the lowest priority that blocks all unmatched traffic.",
-      "remediation_component": "Network",
-      "remediation_category": "Access Control",
-      "remediation_effort": "immediate",
-      "validation_tools": [
-        "bastion"
-      ],
-      "_x_fw_rule_id": "FW-210",
-      "_x_check_type": "rulebase_structure"
-    },
-    {
-      "id": "BA-051",
-      "title": "Firewall: Cloudflare Gateway: DNS Security Policy Not Configured",
-      "aliases": [],
-      "source_tools": [
-        "bastion"
-      ],
-      "risk": "MEDIUM",
-      "description": "No DNS security policies are present. Malicious domain blocking, DoH restrictions, and DNS-based threat intelligence are disabled.",
-      "impact": "Users can resolve malicious domains, access phishing sites, and malware can use any DNS server for C2 communication.",
-      "cwe": [],
-      "cve_examples": [],
-      "cvss_v3_base": 5.4,
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:M/I:M/A:N",
-      "nessus_plugin_ids": [],
-      "qualys_qids": [],
-      "owasp_web": "",
-      "owasp_api": "",
-      "nist_csf2": [],
-      "nist_800_53": [
-        "SI-3"
-      ],
-      "nist_800_171": [],
-      "pci_dss_4": [],
-      "iso_27001": [],
-      "iso_27002": [],
-      "soc2": [],
-      "hitrust": [],
-      "gdpr": [],
-      "mitre_attack": [],
-      "searchsploit_terms": [],
-      "metasploit_modules": [],
-      "kev": false,
-      "remediation_brief": "Enable Cloudflare Gateway DNS filtering. Add policies to block known malware, phishing, and C2 categories.",
-      "remediation_component": "Network",
-      "remediation_category": "Access Control",
-      "remediation_effort": "short_term",
-      "validation_tools": [
-        "bastion"
-      ],
-      "_x_fw_rule_id": "FW-211",
-      "_x_check_type": "rulebase_structure"
-    },
-    {
-      "id": "BA-052",
-      "title": "Firewall: Cloudflare Gateway: Unrestricted SSH/RDP in Network Policy",
-      "aliases": [],
-      "source_tools": [
-        "bastion"
-      ],
-      "risk": "HIGH",
-      "description": "A network policy permits SSH or RDP from any source without identity conditions in Cloudflare Gateway.",
-      "impact": "Any user or device matching the network policy can access SSH/RDP endpoints without additional identity verification, defeating zero-trust principles.",
-      "cwe": [],
-      "cve_examples": [],
-      "cvss_v3_base": 9.8,
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "nessus_plugin_ids": [],
-      "qualys_qids": [],
-      "owasp_web": "",
-      "owasp_api": "",
-      "nist_csf2": [],
-      "nist_800_53": [
-        "SC-7"
-      ],
-      "nist_800_171": [],
-      "pci_dss_4": [],
-      "iso_27001": [],
-      "iso_27002": [],
-      "soc2": [],
-      "hitrust": [],
-      "gdpr": [],
-      "mitre_attack": [],
-      "searchsploit_terms": [],
-      "metasploit_modules": [],
-      "kev": false,
-      "remediation_brief": "Add user/group identity conditions to all SSH/RDP rules. Consider migrating to Cloudflare Access for zero-trust remote access.",
-      "remediation_component": "Network",
-      "remediation_category": "Access Control",
-      "remediation_effort": "immediate",
-      "validation_tools": [
-        "bastion"
-      ],
-      "_x_fw_rule_id": "FW-212",
-      "_x_check_type": "rule_criteria"
-    },
-    {
-      "id": "BA-053",
-      "title": "Firewall: Executive Env: Guest Network Not Isolated from Corporate",
+      "id": "FW-100",
+      "title": "Executive Env: Guest Network Not Isolated from Corporate",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2320,8 +2058,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-054",
-      "title": "Firewall: Executive Env: Personal IoT Devices Reachable from Corporate Network",
+      "id": "FW-101",
+      "title": "Executive Env: Personal IoT Devices Reachable from Corporate Network",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2363,8 +2101,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-055",
-      "title": "Firewall: Executive Env: AV/Conferencing Ports Exposed Internally Without Restriction",
+      "id": "FW-102",
+      "title": "Executive Env: AV/Conferencing Ports Exposed Internally Without Restriction",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2406,8 +2144,8 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-056",
-      "title": "Broken Access Control: Executive Env: No Zero-Trust Access Control for VPN/Remote Access",
+      "id": "FW-103",
+      "title": "Executive Env: No Zero-Trust Access Control for VPN/Remote Access",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2451,8 +2189,8 @@
       "_x_check_type": "rulebase_structure"
     },
     {
-      "id": "BA-057",
-      "title": "Firewall: Executive Env: Logging Disabled on Rules Covering Executive Subnets",
+      "id": "FW-104",
+      "title": "Executive Env: Logging Disabled on Rules Covering Executive Subnets",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2495,8 +2233,270 @@
       "_x_check_type": "rule_criteria"
     },
     {
-      "id": "BA-058",
-      "title": "Firewall: Firewall Rule Permits Traffic to Known Malicious IP ({ip})",
+      "id": "FW-200",
+      "title": "Cato WAN Firewall: Any-Any Permit Rule",
+      "aliases": [],
+      "source_tools": [
+        "bastion"
+      ],
+      "risk": "CRITICAL",
+      "description": "A WAN firewall rule permits all traffic with no source, destination, or service restrictions across SD-WAN sites.",
+      "impact": "Unrestricted site-to-site traffic bypasses intended network segmentation, allowing lateral movement between all connected sites.",
+      "cwe": [],
+      "cve_examples": [],
+      "cvss_v3_base": 9.9,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "nessus_plugin_ids": [],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [],
+      "nist_800_53": [
+        "SC-7"
+      ],
+      "nist_800_171": [],
+      "pci_dss_4": [],
+      "iso_27001": [
+        "A.8.22"
+      ],
+      "iso_27002": [],
+      "soc2": [],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "Replace any-any rules with specific site-to-site policies. Define explicit allowed traffic per application and direction.",
+      "remediation_component": "Network",
+      "remediation_category": "Access Control",
+      "remediation_effort": "immediate",
+      "validation_tools": [
+        "bastion"
+      ],
+      "_x_fw_rule_id": "FW-200",
+      "_x_check_type": "rule_criteria"
+    },
+    {
+      "id": "FW-201",
+      "title": "Cato Internet Firewall: Outbound Any-Any Permit",
+      "aliases": [],
+      "source_tools": [
+        "bastion"
+      ],
+      "risk": "HIGH",
+      "description": "Internet-bound traffic is permitted without application or destination restriction, bypassing CASB and URL filtering controls.",
+      "impact": "Users can reach any internet destination on any port, enabling data exfiltration and access to malicious infrastructure.",
+      "cwe": [],
+      "cve_examples": [],
+      "cvss_v3_base": 8.2,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:M/A:N",
+      "nessus_plugin_ids": [],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [],
+      "nist_800_53": [
+        "SC-7"
+      ],
+      "nist_800_171": [],
+      "pci_dss_4": [],
+      "iso_27001": [],
+      "iso_27002": [],
+      "soc2": [],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "Enable Cato CASB and URL Filtering. Define explicit application allow-lists for internet access. Block all non-approved traffic by default.",
+      "remediation_component": "Network",
+      "remediation_category": "Access Control",
+      "remediation_effort": "short_term",
+      "validation_tools": [
+        "bastion"
+      ],
+      "_x_fw_rule_id": "FW-201",
+      "_x_check_type": "rule_criteria"
+    },
+    {
+      "id": "FW-202",
+      "title": "Cato: No Identity-Based Policy \u2014 All Rules Use IP/Network Only",
+      "aliases": [],
+      "source_tools": [
+        "bastion"
+      ],
+      "risk": "MEDIUM",
+      "description": "All firewall rules use IP addresses or network objects with no user or group identity conditions, missing the zero-trust identity layer.",
+      "impact": "Any device with a matching IP can traverse permitted paths regardless of user identity, reducing the effectiveness of the SASE model.",
+      "cwe": [],
+      "cve_examples": [],
+      "cvss_v3_base": 4.8,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:M/I:M/A:N",
+      "nessus_plugin_ids": [],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [],
+      "nist_800_53": [
+        "AC-17"
+      ],
+      "nist_800_171": [],
+      "pci_dss_4": [],
+      "iso_27001": [
+        "A.8.20"
+      ],
+      "iso_27002": [],
+      "soc2": [],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "Migrate rules to identity-based policies using Cato's user/group identity conditions where possible.",
+      "remediation_component": "Network",
+      "remediation_category": "Access Control",
+      "remediation_effort": "long_term",
+      "validation_tools": [
+        "bastion"
+      ],
+      "_x_fw_rule_id": "FW-202",
+      "_x_check_type": "rulebase_structure"
+    },
+    {
+      "id": "FW-210",
+      "title": "Cloudflare Gateway: No Default Block on Network Policy",
+      "aliases": [],
+      "source_tools": [
+        "bastion"
+      ],
+      "risk": "HIGH",
+      "description": "No default-deny network policy exists in Cloudflare Gateway. Traffic not matching any explicit rule is passed through.",
+      "impact": "Traffic not matching any explicit rule is permitted by default, allowing access to unclassified destinations and services.",
+      "cwe": [],
+      "cve_examples": [],
+      "cvss_v3_base": 7.3,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:M/I:M/A:L",
+      "nessus_plugin_ids": [],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [],
+      "nist_800_53": [
+        "SC-7(5)"
+      ],
+      "nist_800_171": [],
+      "pci_dss_4": [],
+      "iso_27001": [],
+      "iso_27002": [],
+      "soc2": [],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "Add a catch-all network policy at the lowest priority that blocks all unmatched traffic.",
+      "remediation_component": "Network",
+      "remediation_category": "Access Control",
+      "remediation_effort": "immediate",
+      "validation_tools": [
+        "bastion"
+      ],
+      "_x_fw_rule_id": "FW-210",
+      "_x_check_type": "rulebase_structure"
+    },
+    {
+      "id": "FW-211",
+      "title": "Cloudflare Gateway: DNS Security Policy Not Configured",
+      "aliases": [],
+      "source_tools": [
+        "bastion"
+      ],
+      "risk": "MEDIUM",
+      "description": "No DNS security policies are present. Malicious domain blocking, DoH restrictions, and DNS-based threat intelligence are disabled.",
+      "impact": "Users can resolve malicious domains, access phishing sites, and malware can use any DNS server for C2 communication.",
+      "cwe": [],
+      "cve_examples": [],
+      "cvss_v3_base": 5.4,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:M/I:M/A:N",
+      "nessus_plugin_ids": [],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [],
+      "nist_800_53": [
+        "SI-3"
+      ],
+      "nist_800_171": [],
+      "pci_dss_4": [],
+      "iso_27001": [],
+      "iso_27002": [],
+      "soc2": [],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "Enable Cloudflare Gateway DNS filtering. Add policies to block known malware, phishing, and C2 categories.",
+      "remediation_component": "Network",
+      "remediation_category": "Access Control",
+      "remediation_effort": "short_term",
+      "validation_tools": [
+        "bastion"
+      ],
+      "_x_fw_rule_id": "FW-211",
+      "_x_check_type": "rulebase_structure"
+    },
+    {
+      "id": "FW-212",
+      "title": "Cloudflare Gateway: Unrestricted SSH/RDP in Network Policy",
+      "aliases": [],
+      "source_tools": [
+        "bastion"
+      ],
+      "risk": "HIGH",
+      "description": "A network policy permits SSH or RDP from any source without identity conditions in Cloudflare Gateway.",
+      "impact": "Any user or device matching the network policy can access SSH/RDP endpoints without additional identity verification, defeating zero-trust principles.",
+      "cwe": [],
+      "cve_examples": [],
+      "cvss_v3_base": 9.8,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "nessus_plugin_ids": [],
+      "qualys_qids": [],
+      "owasp_web": "",
+      "owasp_api": "",
+      "nist_csf2": [],
+      "nist_800_53": [
+        "SC-7"
+      ],
+      "nist_800_171": [],
+      "pci_dss_4": [],
+      "iso_27001": [],
+      "iso_27002": [],
+      "soc2": [],
+      "hitrust": [],
+      "gdpr": [],
+      "mitre_attack": [],
+      "searchsploit_terms": [],
+      "metasploit_modules": [],
+      "kev": false,
+      "remediation_brief": "Add user/group identity conditions to all SSH/RDP rules. Consider migrating to Cloudflare Access for zero-trust remote access.",
+      "remediation_component": "Network",
+      "remediation_category": "Access Control",
+      "remediation_effort": "immediate",
+      "validation_tools": [
+        "bastion"
+      ],
+      "_x_fw_rule_id": "FW-212",
+      "_x_check_type": "rule_criteria"
+    },
+    {
+      "id": "BA-TI-001",
+      "title": "Firewall Rule Permits Traffic to Known Malicious IP ({ip})",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2533,7 +2533,7 @@
       "searchsploit_terms": [],
       "metasploit_modules": [],
       "kev": false,
-      "remediation_brief": "1. Immediately add a deny rule for the malicious IP above this permit rule. 2. Investigate firewall logs for any traffic to/from the IP. 3. If traffic occurred, treat as a potential incident — isolate affected hosts and begin forensic analysis. 4. Review the rule to determine if it can be narrowed.",
+      "remediation_brief": "1. Immediately add a deny rule for the malicious IP above this permit rule. 2. Investigate firewall logs for any traffic to/from the IP. 3. If traffic occurred, treat as a potential incident \u2014 isolate affected hosts and begin forensic analysis. 4. Review the rule to determine if it can be narrowed.",
       "remediation_component": "Network",
       "remediation_category": "Access Control",
       "remediation_effort": "immediate",
@@ -2543,8 +2543,8 @@
       "_x_check_type": "threat_intelligence"
     },
     {
-      "id": "BA-059",
-      "title": "Firewall: Firewall Rule Permits Traffic to Suspected Malicious IP ({ip})",
+      "id": "BA-TI-002",
+      "title": "Firewall Rule Permits Traffic to Suspected Malicious IP ({ip})",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2591,8 +2591,8 @@
       "_x_check_type": "threat_intelligence"
     },
     {
-      "id": "BA-060",
-      "title": "Firewall: Firewall Rule Blocks Known Malicious IP ({ip})",
+      "id": "BA-TI-003",
+      "title": "Firewall Rule Blocks Known Malicious IP ({ip})",
       "aliases": [],
       "source_tools": [
         "bastion"
@@ -2623,7 +2623,7 @@
       "searchsploit_terms": [],
       "metasploit_modules": [],
       "kev": false,
-      "remediation_brief": "No action required — the deny rule is correctly blocking the malicious IP. Ensure this rule remains in place and is not overridden by a broader permit rule above it in the policy.",
+      "remediation_brief": "No action required \u2014 the deny rule is correctly blocking the malicious IP. Ensure this rule remains in place and is not overridden by a broader permit rule above it in the policy.",
       "remediation_component": "Network",
       "remediation_category": "Access Control",
       "remediation_effort": "",

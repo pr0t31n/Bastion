@@ -224,10 +224,9 @@ def audit_one_config(config_path: Path, *, vendor: str | None,
     Each finding is normalised through Bastion's TitleCase → UPPERCASE."""
     text = config_path.read_text(encoding="utf-8", errors="replace")
     if vendor is None:
-        vendor = detect_vendor(text)
-    parser_cls = get_parser(vendor)
-    parser = parser_cls()
-    parse_result = parser.parse(text)
+        vendor = detect_vendor(text, config_path.name)
+    parser = get_parser(vendor, text, config_path.name)
+    parse_result = parser.parse()
 
     engine = AuditEngine()
     findings = engine.run(parse_result)
@@ -294,11 +293,10 @@ def _extract_rule_ips(configs: list[Path], vendor_override: str | None) -> list[
             text = cfg.read_text(encoding="utf-8", errors="replace")
         except Exception:
             continue
-        v = vendor_override or detect_vendor(text)
-        parser_cls = get_parser(v)
-        parser = parser_cls()
+        v = vendor_override or detect_vendor(text, cfg.name)
+        parser = get_parser(v, text, cfg.name)
         try:
-            pr = parser.parse(text)
+            pr = parser.parse()
         except Exception:
             continue
         for rule in pr.rules:

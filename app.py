@@ -256,14 +256,13 @@ def audit_one_config(config_path: Path, *, vendor: str | None,
     line_count = text.count("\n")
     if vendor is None:
         _log(f"[audit] Auto-detecting vendor for {config_path.name} ({line_count} lines)...")
-        vendor = detect_vendor(text)
+        vendor = detect_vendor(text, config_path.name)
         _log(f"[audit] Vendor detected as '{vendor}' for {config_path.name}")
     else:
         _log(f"[audit] Using specified vendor '{vendor}' for {config_path.name}")
-    parser_cls = get_parser(vendor)
-    parser = parser_cls()
+    parser = get_parser(vendor, text, config_path.name)
     _log(f"[audit] Running {vendor} parser on {config_path.name}...")
-    parse_result = parser.parse(text)
+    parse_result = parser.parse()
     rule_count = len(parse_result.rules) if hasattr(parse_result, "rules") else 0
     _log(f"[audit] Parsed {config_path.name} — {rule_count} firewall rules extracted")
     if _ie and hasattr(parse_result, "rules"):
@@ -387,11 +386,10 @@ def _extract_rule_ips(configs: list[Path], vendor_override: str | None) -> list[
             text = cfg.read_text(encoding="utf-8", errors="replace")
         except Exception:
             continue
-        v = vendor_override or detect_vendor(text)
-        parser_cls = get_parser(v)
-        parser = parser_cls()
+        v = vendor_override or detect_vendor(text, cfg.name)
+        parser = get_parser(v, text, cfg.name)
         try:
-            pr = parser.parse(text)
+            pr = parser.parse()
         except Exception:
             continue
         for rule in pr.rules:
